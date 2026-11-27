@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+.cache/
+artifacts/*.pt
+artifacts/*.json
+artifacts/*.png
+.streamlit/
